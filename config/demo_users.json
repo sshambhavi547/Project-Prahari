@@ -1,0 +1,16 @@
+[
+    {
+        "username": "pwd_admin",
+        "password": "$2y$10$bLhjTitYuEHlMpAFny6PduMxOUlgF\/cG8G3sU2fgTI3QQSlgvh8\/S",
+        "user_type": "pwd",
+        "name": "R. K. Sharma",
+        "designation": "Executive Engineer"
+    },
+    {
+        "username": "contractor01",
+        "password": "$2y$10$Nq95vuDxVxwJyywsfiHLieJLmE.jZ8ksPpUsLp3qaWpe15mh0FRmy",
+        "user_type": "contractor",
+        "name": "Ashok Constructions Pvt. Ltd.",
+        "designation": "Registered Contractor"
+    }
+]
